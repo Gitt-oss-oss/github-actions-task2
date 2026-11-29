@@ -1,4 +1,4 @@
-name: CI Maven Projects
+name: CI Maven Project
 
 on: [ push, pull_request ]
 
